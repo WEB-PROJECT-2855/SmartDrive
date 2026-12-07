@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.smartdrive.auto'; compileSdk 35
+ defaultConfig { applicationId 'com.smartdrive.auto'; minSdk 23; targetSdk 32; versionCode 1; versionName '1.0' }
+}
